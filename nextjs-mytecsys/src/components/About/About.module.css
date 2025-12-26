@@ -1,0 +1,141 @@
+.about {
+  padding: 120px 0;
+  background: var(--light-bg);
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 80px;
+}
+
+.label {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(0, 102, 204, 0.1);
+  border-radius: 50px;
+  color: var(--primary-blue);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 2.75rem;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.highlight {
+  color: var(--primary-blue);
+}
+
+.description {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.story {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.story h3 {
+  font-size: 1.25rem;
+  color: var(--primary-blue);
+  margin-bottom: 12px;
+}
+
+.story h3:last-of-type {
+  margin-top: 32px;
+}
+
+.story p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.valueCard {
+  background: var(--white);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+
+.valueCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.valueIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, rgba(0, 102, 204, 0.1), rgba(0, 163, 224, 0.1));
+  border-radius: 12px;
+  color: var(--primary-blue);
+  margin-bottom: 20px;
+}
+
+.valueCard h4 {
+  font-size: 1.125rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.valueCard p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 968px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .about {
+    padding: 80px 0;
+  }
+
+  .values {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 1.875rem;
+  }
+}

@@ -1,0 +1,299 @@
+.page {
+  padding-top: 80px;
+}
+
+.hero {
+  padding: 100px 0 80px;
+  background: linear-gradient(135deg, var(--dark-navy) 0%, var(--primary-dark) 100%);
+  text-align: center;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.label {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(0, 212, 255, 0.15);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 50px;
+  color: var(--accent-blue);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 3rem;
+  color: var(--white);
+  margin-bottom: 24px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.highlight {
+  background: linear-gradient(135deg, var(--accent-blue), var(--secondary-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--gray-300);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.story {
+  padding: 100px 0;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.storyContent h2 {
+  font-size: 2.25rem;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.storyContent p {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.storyStats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.statCard {
+  background: var(--light-bg);
+  padding: 32px 24px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.statNumber {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  font-family: var(--font-primary);
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.mission {
+  padding: 100px 0;
+  background: var(--light-bg);
+}
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.missionCard {
+  background: var(--white);
+  padding: 48px 40px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.missionCard h3 {
+  font-size: 1.5rem;
+  color: var(--primary-blue);
+  margin-bottom: 20px;
+}
+
+.missionCard p {
+  font-size: 1.0625rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.values {
+  padding: 100px 0;
+}
+
+.sectionTitle {
+  font-size: 2.25rem;
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionSubtitle {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 600px;
+  margin: -40px auto 60px;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.valueCard {
+  text-align: center;
+  padding: 40px 24px;
+}
+
+.valueNumber {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--gray-200);
+  font-family: var(--font-primary);
+  display: block;
+  margin-bottom: 20px;
+}
+
+.valueCard h4 {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.valueCard p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.leadership {
+  padding: 100px 0;
+  background: var(--dark-navy);
+}
+
+.leadership .sectionTitle {
+  color: var(--white);
+}
+
+.leadership .sectionSubtitle {
+  color: var(--gray-400);
+}
+
+.leadershipGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.leaderCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 40px 24px;
+  text-align: center;
+  transition: all var(--transition-normal);
+}
+
+.leaderCard:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-8px);
+}
+
+.leaderAvatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+  border-radius: 50%;
+  color: var(--white);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.leaderCard h4 {
+  font-size: 1.125rem;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.leaderRole {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--accent-blue);
+  margin-bottom: 16px;
+}
+
+.leaderCard p {
+  font-size: 0.95rem;
+  color: var(--gray-400);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .valuesGrid,
+  .leadershipGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .storyGrid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .missionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 80px 0 60px;
+  }
+
+  .story,
+  .mission,
+  .values,
+  .leadership {
+    padding: 60px 0;
+  }
+
+  .valuesGrid,
+  .leadershipGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 1.875rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.875rem;
+  }
+}
